@@ -29,6 +29,10 @@
     .second_slide {
         background: #e7e9f6 !important;
     }
+    .sliderbanner {
+        background: url(../images/banner-1.webp) !important;
+        background-position: right !important;
+    }
 }
 @media only screen and (max-width:991px){
 
