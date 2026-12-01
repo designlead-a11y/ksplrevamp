@@ -846,6 +846,26 @@ body {
   font-weight: 600;
 }
 
+/* ==========================================================================
+   Banner Pre-Initialization Layout Stability
+   Prevent .banner from collapsing while jQuery/Owl Carousel defer-load
+   ========================================================================== */
+.banner {
+  background-color: #eef4ff;
+}
+
+#banner-slider:not(.owl-loaded) {
+  display: block;
+}
+
+#banner-slider:not(.owl-loaded) > .item:not(:first-child) {
+  display: none;
+}
+
+#banner-slider.owl-loading {
+  opacity: 1;
+}
+
 
 
 
