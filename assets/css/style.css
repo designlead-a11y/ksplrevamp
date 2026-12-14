@@ -158,8 +158,12 @@ summary {
   border-color: #124195;
 }
 
+#banner-slider .owl-item.active {
+  opacity: 1 !important;
+}
+
 .primary-btn {
-  background: #DD0031;
+  background: #D4002F;
   color: #fff;
   display: inline-flex;
   justify-content: center;
@@ -174,6 +178,14 @@ summary {
   transition: .3s ease-in-out all;
 }
 .primary-btn span.material-symbols-outlined {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
   transition: .2s ease-in-out all;
 }
 .primary-btn:hover {
@@ -199,6 +211,14 @@ summary {
   transition: .3s ease-in-out all;
 }
 .secondary-btn span.material-symbols-outlined {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
   transition: .2s ease-in-out all;
 }
 .secondary-btn:hover {
@@ -234,6 +254,14 @@ summary {
   transition: .3s ease-in-out all;
 }
 .secondary-blue-btn span.material-symbols-outlined {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
   transition: .2s ease-in-out all;
 }
 .secondary-blue-btn:hover {
@@ -259,6 +287,14 @@ summary {
   transition: .3s ease-in-out all;
 }
 .secondary-white-line span.material-symbols-outlined {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
   transition: .2s ease-in-out all;
 }
 .secondary-white-line:hover {
@@ -285,6 +321,14 @@ summary {
   transition: .3s ease-in-out all;
 }
 .secondary-black-line span.material-symbols-outlined {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
   transition: .2s ease-in-out all;
 }
 .secondary-black-line:hover {

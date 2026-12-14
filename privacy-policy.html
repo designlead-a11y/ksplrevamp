@@ -10,6 +10,9 @@
       <link rel="shortcut icon" href="assets/images/favicon.webp">
 
       <!-- Google Fonts & Symbols -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
 
       <!-- Tailwind CSS & Custom CSS -->
@@ -18,7 +21,7 @@
    </head>   <body class="">
       <!-- header sec start -->
       <header class="header fixed top-0 sm:top-5 left-0 w-full z-50 py-3 sm:py-4 transition-all duration-300">
-         <div class="container-fluid relative">
+         <div class="w-[80%] max-w-[1400px] mx-auto min-[1280px]:max-[1366px]:w-[90%] min-[1024px]:max-[1279px]:w-[95%] min-[768px]:max-[1023px]:w-[90%] min-[640px]:max-[767px]:w-[95%] max-[639px]:w-[90%] relative">
             <div class="inner_header relative rounded-full py-2 sm:py-3 flex items-center justify-between gap-4">
                
                <!-- Logo -->
@@ -716,8 +719,8 @@
    
                                  <!-- Action Button & Bottom Link -->
                                  <div>
-                                    <a href="#" class="primary-btn w-full">
-                                       Get Started
+                                    <a href="#" class="primary-btn w-full quote-modal-trigger">
+                                       Get a Quote
                                        <span class="material-symbols-outlined !text-lg">arrow_forward</span>
                                     </a>
                                     <a href="#" class="text-xs font-semibold text-slate-600 hover:text-[#124195] text-center block mt-3.5 transition">
@@ -767,8 +770,8 @@
    
                                  <!-- Action Button & Bottom Link -->
                                  <div>
-                                    <a href="#" class="primary-btn w-full">
-                                       Get Started
+                                    <a href="#" class="primary-btn w-full quote-modal-trigger">
+                                       Get a Quote
                                        <span class="material-symbols-outlined !text-lg">arrow_forward</span>
                                     </a>
                                     <a href="#" class="text-xs font-semibold text-slate-600 hover:text-[#124195] text-center block mt-3.5 transition">
@@ -818,8 +821,8 @@
    
                                  <!-- Action Button & Bottom Link -->
                                  <div>
-                                    <a href="#" class="primary-btn w-full">
-                                       Get Started
+                                    <a href="#" class="primary-btn w-full quote-modal-trigger">
+                                       Get a Quote
                                        <span class="material-symbols-outlined !text-lg">arrow_forward</span>
                                     </a>
                                     <a href="#" class="text-xs font-semibold text-slate-600 hover:text-[#124195] text-center block mt-3.5 transition">
@@ -835,18 +838,16 @@
                   </div>
 
                   <!-- Industries Megamenu Dropdown -->
-                  <div class="nav-dropdown group py-2">
+                  <!-- <div class="nav-dropdown group py-2">
                      <a href="#" class="dropdown-toggle inline-flex items-center gap-1.5 text-[#121212] font-medium text-xs sm:text-sm xl:text-base hover:text-[#124195] group-hover:text-[#124195] transition">
                         <span>Industries</span>
                         <img src="assets/images/dropdown-logos/dropdown-bottom-arrow.svg" alt="arrow" class="dropdown-arrow w-2.5 h-auto transition-transform duration-200 group-hover:rotate-180">
                      </a>
 
-                     <!-- Desktop Industries Megamenu Panel -->
                      <div class="pt-8 -mt-5 megamenu-panel hidden group-hover:block absolute left-0 right-0 w-full top-full">
                         <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-[0_25px_60px_rgba(0,0,0,0.15)] border border-slate-100 z-50 transition-all duration-300">
                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 text-left">
                               
-                              <!-- Card 1: Healthcare -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Healthcare</span>
@@ -856,7 +857,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 2: BFSI -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">BFSI</span>
@@ -866,7 +866,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 3: Education & EdTech -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Education &amp; EdTech</span>
@@ -876,7 +875,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 4: Retail & E-commerce -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Retail &amp; E-commerce</span>
@@ -886,7 +884,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 5: Manufacturing -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Manufacturing</span>
@@ -896,7 +893,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 6: Hospitality & Travel -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Hospitality &amp; Travel</span>
@@ -906,7 +902,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 7: Real Estate -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Real Estate</span>
@@ -916,7 +911,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 8: Logistics & Supply Chain -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Logistics &amp; Supply Chain</span>
@@ -926,7 +920,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 9: Telecom -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Telecom</span>
@@ -936,7 +929,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 10: Oil & Gas -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Oil &amp; Gas</span>
@@ -946,7 +938,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 11: Mining -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Mining</span>
@@ -956,7 +947,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 12: Government & Public Sector -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Government &amp; Public Sector</span>
@@ -966,7 +956,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 13: Sports -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Sports</span>
@@ -976,7 +965,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 14: Restaurant & Food -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Restaurant &amp; Food</span>
@@ -986,7 +974,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 15: Legal & IT Consulting -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Legal &amp; IT Consulting</span>
@@ -996,7 +983,6 @@
                                  </span>
                               </a>
 
-                              <!-- Card 16: Aviation -->
                               <a href="#" class="bg-white border border-slate-200/80 hover:border-[#124195] rounded-2xl p-3.5 sm:p-4 shadow-xs hover:shadow-md transition-all duration-300 group/indcard flex items-center justify-between gap-3">
                                  <div class="flex items-center gap-3 min-w-0 flex-1">
                                     <span class="text-sm sm:text-base font-medium text-[#121212] leading-snug group-hover/indcard:text-[#124195] transition">Aviation</span>
@@ -1009,7 +995,7 @@
                            </div>
                         </div>
                      </div>
-                  </div>
+                  </div> -->
 
                   <!-- Resources Megamenu Dropdown -->
                   <div class="nav-dropdown group py-2">
@@ -1117,13 +1103,13 @@
 
                <!-- Header CTA & Mobile Menu Toggle -->
                <div class="flex items-center gap-2 sm:gap-3">
-                  <a href="#" class="group inline-flex items-center justify-center gap-2 px-6 py-2.5 lg:py-3 bg-[#E6002E] hover:bg-[#c80028] text-white font-semibold text-sm lg:text-base rounded-full transition-all duration-300 shrink-0 quote-modal-trigger">
+                  <a href="#" class="group inline-flex items-center justify-center gap-2 px-6 py-2.5 lg:py-3 bg-[#D4002F] hover:bg-[#124195] text-white font-semibold text-sm lg:text-base rounded-full transition-all duration-300 shrink-0 quote-modal-trigger">
                      <span>Get a Quote</span>
                      <span class="material-symbols-outlined !hidden sm:!inline-block !text-sm sm:!text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
                   </a>
 
                   <!-- Mobile Menu Button -->
-                  <button id="mobile-menu-btn" class="flex lg:hidden items-center justify-center bg-[#E6002E] hover:bg-[#c80028] text-white w-10 h-10 sm:w-11 sm:h-11 rounded-full transition focus:outline-none shrink-0" aria-label="Toggle menu">
+                  <button id="mobile-menu-btn" class="flex lg:hidden items-center justify-center bg-[#D4002F] hover:bg-[#124195] text-white w-10 h-10 sm:w-11 sm:h-11 rounded-full transition focus:outline-none shrink-0" aria-label="Toggle menu">
                      <span id="mobile-menu-icon" class="material-symbols-outlined text-2xl">menu</span>
                   </button>
                </div>
@@ -1507,7 +1493,7 @@
                   </details>
 
                   <!-- Mobile Industries Section -->
-                  <details class="group/acc border-b border-slate-100 pb-3" name="mobile-version-menu">
+                  <!-- <details class="group/acc border-b border-slate-100 pb-3" name="mobile-version-menu">
                      <summary class="flex items-center justify-between font-semibold text-slate-900 text-base py-2 cursor-pointer list-none select-none">
                         <div class="flex items-center gap-2.5">
                            <span>Industries</span>
@@ -1597,7 +1583,7 @@
                         </a>
 
                      </div>
-                  </details>
+                  </details> -->
 
                   <!-- Mobile Resources Section -->
                   <details class="group/acc border-b border-slate-100 pb-3" name="mobile-version-menu">

@@ -29,10 +29,10 @@
     .second_slide {
         background: #e7e9f6 !important;
     }
-    .sliderbanner {
+    /* .sliderbanner {
         background: url(../images/banner-1.webp) !important;
         background-position: right !important;
-    }
+    } */
 }
 @media only screen and (max-width:991px){
 
@@ -54,6 +54,9 @@
     }
     .sectionbottompadding {
         padding-bottom: 60px;
+    }
+    #casestudiesslider .owl-dots {
+        display: none;
     }
 }
 @media only screen and (max-width:639px){

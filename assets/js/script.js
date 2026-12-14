@@ -57,17 +57,27 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
+// Global accessible labels for all Owl Carousels on the page
+$(document).on('initialized.owl.carousel refreshed.owl.carousel', '.owl-carousel', function () {
+  $(this).find('.owl-dot').each(function (index) {
+    $(this).attr('aria-label', 'Go to slide ' + (index + 1));
+  });
+  $(this).find('.owl-prev').attr('aria-label', 'Previous slide');
+  $(this).find('.owl-next').attr('aria-label', 'Next slide');
+});
+
 $(document).ready(function(){
   // banner-slider
   if ($('#banner-slider').length) {
     $('#banner-slider').owlCarousel({
-      loop: true,
+      loop: false,
+      rewind: true,
       margin: 0,
       nav: false,
       dots: false,
       autoplay: true,
       autoplayTimeout: 6000,
-      smartSpeed: 6000,
+      smartSpeed: 1000,
       animateOut: 'fadeOut',
       animateIn: 'fadeIn',
       items: 1,
@@ -89,7 +99,7 @@ $(document).ready(function(){
       autoplay: true,
       items: 1,
       responsive: {
-        0: {items: 1},
+        0: {items: 1,dots: false},
         1000: {items: 1}
       }
     });
